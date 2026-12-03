@@ -43,8 +43,12 @@ const MENU = {
         { id: 'h11', nombre: 'La Cucurella', precio: 16000 },
         { id: 'h11d', nombre: 'La Cucurella Doble', precio: 22000 },
         { id: 'h11t', nombre: 'La Cucurella Triple', precio: 30000 },
-        { id: 'h14', nombre: '390 Hamburguer', precio: 17000 },
-        { id: 'h14d', nombre: '390 Hamburguer Doble', precio: 24000 }
+        { id: 'h17', nombre: 'Gosa Trump', precio: 16000 },
+        { id: 'h17d', nombre: 'Gosa Trump Doble', precio: 23000 },
+        { id: 'h17t', nombre: 'Gosa Trump Triple', precio: 31000 },
+        { id: 'h16', nombre: 'La Novena', precio: 17000 },
+        { id: 'h16d', nombre: 'La Novena Doble', precio: 23000 },
+        { id: 'h16t', nombre: 'La Novena Triple', precio: 31000 }
     ],
     salchipapas: [
         { id: 's1', nombre: 'Rapi Gosa', precio: 10000 },
